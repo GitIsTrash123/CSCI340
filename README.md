@@ -1,2 +1,2 @@
-# CSCI340
-Homework For 340 -USCA
+# CSCI225
+Homework For 225 -USCA
